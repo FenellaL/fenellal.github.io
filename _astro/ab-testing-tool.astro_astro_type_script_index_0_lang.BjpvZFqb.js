@@ -1,0 +1,1 @@
+import"./profile.BsYB2WVR.js";

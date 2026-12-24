@@ -1,0 +1,1 @@
+import"./tabs.CPomMc31.js";
